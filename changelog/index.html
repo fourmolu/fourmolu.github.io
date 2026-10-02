@@ -39,6 +39,88 @@
         
         <main role="main">
     <h1>Changelog</h1>
+<h2>Fourmolu 0.21.0.0</h2>
+<ul><li><p>Import lines separated by comments without blank lines are now considered one import group</p>
+</li>
+</ul>
+<h3>Upstream changes:</h3>
+<h4>Ormolu 0.9.0.0</h4>
+<ul><li><p>Comments are now attached to the syntax tree by position, before anything
+is printed, rather than by a cursor advanced as the printer walks the
+tree. Which element owns a comment no longer depends on the order in which
+the printer happens to visit things, so comments stop escaping the
+construct they were written in when Ormolu sorts or regroups it: a comment
+inside an import list stays there, a comment after a quasi-quote stops
+floating to the bottom of the file, and a comment attached to an import
+travels with that import when the imports are sorted. <a href="https://github.com/tweag/ormolu/issues/1074">Issue
+1074</a> and <a href="https://github.com/tweag/ormolu/issues/1076">issue
+1076</a>.</p>
+</li>
+<li><p>Haddock comments are now printed as they were written instead of being
+rebuilt from the documentation string GHC parsed out of them. A <code>{- | … -}</code> stays a block comment rather than becoming <code>--</code> lines, an empty <code>-- |</code>
+is no longer dropped, and a <code>{- *** … -}</code> section heading keeps its
+meaning. <a href="https://github.com/tweag/ormolu/issues/641">Issue 641</a>, <a href="https://github.com/tweag/ormolu/issues/822">issue
+822</a>, and <a href="https://github.com/tweag/ormolu/issues/1159">issue
+1159</a>.</p>
+<p>Ormolu still puts a space after a Haddock's trigger, re-indents a block
+Haddock to line up with the code it documents, and rewrites a trailing <code>-- ^ X</code> as a leading <code>-- | X</code> when it moves the comment in front of what it
+documents.</p>
+</li>
+<li><p>Backslashes are no longer added to lines in the middle of a comment block,
+where Haddock does not look for a trigger anyway. <a href="https://github.com/tweag/ormolu/issues/1131">Issue
+1131</a>.</p>
+</li>
+<li><p>A comment written on its own line in front of an operator no longer
+strands the operator at the start of the next line. In a <code>do</code> block that
+changed what the code meant, because <code>$</code> at the beginning of a line is
+read as a new statement rather than as a continuation of the previous one.
+<a href="https://github.com/tweag/ormolu/issues/1028">Issue 1028</a>.</p>
+</li>
+<li><p>A comment written after <code>=</code>, <code>-&gt;</code>, or a lambda arrow now stays on that
+line instead of being pushed onto the next one, and the result is
+idempotent. <code>f x = -- note</code> no longer becomes an <code>=</code> stranded on a line of
+its own. <a href="https://github.com/tweag/ormolu/issues/786">Issue 786</a>, <a href="https://github.com/tweag/ormolu/issues/810">issue
+810</a>, and <a href="https://github.com/tweag/ormolu/issues/936">issue
+936</a>.</p>
+</li>
+<li><p>Layout decisions now take comments into account. A comment that falls
+inside a construct can no longer be squeezed into a single-line rendering
+of it.</p>
+</li>
+<li><p>A comment block that trails a line of code and continues below it no
+longer drops to the start of the line, which could put the rest of the
+block outside the construct it was written in.</p>
+</li>
+<li><p>A construct that brackets its contents is no longer put on one line when
+something inside it is documented with a <code>-- |</code> Haddock. Such a Haddock
+takes whole lines, so it used to swallow the closing bracket: a documented
+<code>deriving</code> clause came out as <code>deriving (-- | B</code>, and a documented field
+of a short record as <code>{-- | …</code>, which did not even parse. <a href="https://github.com/tweag/ormolu/issues/752">Issue
+752</a> and <a href="https://github.com/tweag/ormolu/issues/1164">issue
+1164</a>.</p>
+<p>A <code>{- | … -}</code> Haddock is self-delimiting and does not force anything, so
+a declaration documented that way is left as it was written rather than
+being broken up: <code>data A = A {- | a number -} Int Bool</code> stays on one line
+where it used to be spread over five.</p>
+</li>
+<li><p>Only pragmas in the file header are hoisted to the top of the module now.
+A <code>LANGUAGE</code> or <code>OPTIONS_GHC</code> pragma written after the first import or
+declaration stays where it is, and no longer drags the comments above it
+to the top of the file. GHC reads the header and stops, so such a pragma
+never affected compilation; moving it was giving it an effect it did not
+have. <a href="https://github.com/tweag/ormolu/issues/1168">Issue 1168</a>.</p>
+</li>
+<li><p>A comment above a <code>{-# LANGUAGE A, B #-}</code> pragma is no longer duplicated
+when the pragma is split into one per extension; it stays with the first.
+<a href="https://github.com/tweag/ormolu/issues/787">Issue 787</a>.</p>
+</li>
+<li><p>Ormolu now checks that the comments of the output correspond to the
+comments of the input—none dropped, duplicated, invented, or reordered—and
+refuses to format when they do not. This runs alongside the existing check
+that the AST is unchanged, is disabled by <code>--unsafe</code>, and costs nothing
+extra: the printer already records where it put each comment.</p>
+</li>
+</ul>
 <h2>Fourmolu 0.20.1.0</h2>
 <h3>Upstream changes:</h3>
 <h4>Ormolu 0.8.2.0</h4>
@@ -1228,7 +1310,7 @@ anymore. <a href="https://github.com/tweag/ormolu/issues/404">Issue 404</a>.</p>
         <footer class="border-top border-secondary-subtle mt-5 p-4">
             <p>
                 Documentation built from commit
-                <a href="https://github.com/fourmolu/fourmolu/tree/edd8312a7e0d8dc9315fc7c175df02e22603e9e4"><code>edd8312a7e0d8dc9315fc7c175df02e22603e9e4</code></a>
+                <a href="https://github.com/fourmolu/fourmolu/tree/cae291b3363c9a404a16caeba79f704683b96c1a"><code>cae291b3363c9a404a16caeba79f704683b96c1a</code></a>
             </p>
             <p>
                 Site proudly generated by
