@@ -40,11 +40,11 @@
         <main role="main">
     <h1>Changelog</h1>
 <h2>Fourmolu 0.21.1.0</h2>
-<ul><li><p>Support <code>Cabal-syntax-3.18</code>, and thus GHC 9.14.2 and 9.12.5 (<a href="https://github.com/fourmolu/fourmolu/pull/560">#560</a>).</p>
+<ul><li><p>Support <code>Cabal-syntax-3.18</code>, and thus GHC 9.14.2 and 9.12.5. <a href="https://github.com/fourmolu/fourmolu/pull/560">#560</a></p>
 </li>
 </ul>
 <h2>Fourmolu 0.21.0.0</h2>
-<ul><li><p>Import lines separated by comments without blank lines are now considered one import group</p>
+<ul><li><p>Import lines separated by comments without blank lines are now considered one import group.</p>
 </li>
 </ul>
 <h3>Upstream changes:</h3>
@@ -168,18 +168,18 @@ import. <a href="https://github.com/tweag/ormolu/issues/1189">Issue 1189</a>.</p
 </ul>
 <h2>Fourmolu 0.20.0.0</h2>
 <p>Now installable with GHCup! See README for details.</p>
-<ul><li><p>Improve <code>import-grouping</code> configuration</p>
-<ul><li><p>Add the <code>scope</code> option for import grouping (<a href="https://github.com/fourmolu/fourmolu/pull/525">#525</a>).</p>
+<ul><li><p>Improve <code>import-grouping</code> configuration:</p>
+<ul><li><p>Add the <code>scope</code> option for import grouping. <a href="https://github.com/fourmolu/fourmolu/pull/525">#525</a></p>
 </li>
-<li><p>Deprecate the <code>match</code> option for import grouping in favor of <code>glob</code> and <code>scope</code> (<a href="https://github.com/fourmolu/fourmolu/pull/525">#525</a>).</p>
+<li><p>Deprecate the <code>match</code> option for import grouping in favor of <code>glob</code> and <code>scope</code>. <a href="https://github.com/fourmolu/fourmolu/pull/525">#525</a></p>
 </li>
-<li><p>Add the <code>import-list</code> option for import grouping (<a href="https://github.com/fourmolu/fourmolu/pull/522">#522</a>).</p>
+<li><p>Add the <code>import-list</code> option for import grouping. <a href="https://github.com/fourmolu/fourmolu/pull/522">#522</a></p>
 </li>
 </ul>
 </li>
-<li><p>Add a <code>record-style</code> to configure the placement of record braces. (<a href="https://github.com/fourmolu/fourmolu/issues/467">#467</a>)</p>
+<li><p>Add a <code>record-style</code> to configure the placement of record braces. <a href="https://github.com/fourmolu/fourmolu/issues/467">#467</a></p>
 </li>
-<li><p>Fix applying <code>indent-wheres</code> configuration to pattern synonyms with explicit bidirectional <code>where</code> clauses (<a href="https://github.com/fourmolu/fourmolu/issues/486">#486</a>)</p>
+<li><p>Fix applying <code>indent-wheres</code> configuration to pattern synonyms with explicit bidirectional <code>where</code> clauses. <a href="https://github.com/fourmolu/fourmolu/issues/486">#486</a></p>
 </li>
 </ul>
 <h3>Upstream changes:</h3>
@@ -232,9 +232,9 @@ import. <a href="https://github.com/tweag/ormolu/issues/1189">Issue 1189</a>.</p
 </li>
 </ul>
 <h2>Fourmolu 0.19.0.0</h2>
-<ul><li><p>Add <code>haddock-location-signature</code>, to configure haddock location independently of <code>function-arrows</code> (<a href="https://github.com/fourmolu/fourmolu/issues/376">#376</a>)</p>
+<ul><li><p>Add <code>haddock-location-signature</code>, to configure haddock location independently of <code>function-arrows</code>. <a href="https://github.com/fourmolu/fourmolu/issues/376">#376</a></p>
 </li>
-<li><p>Add new <code>if-style</code> option to allow hanging then/else keywords (<a href="https://github.com/fourmolu/fourmolu/pull/479">#479</a>)</p>
+<li><p>Add new <code>if-style</code> option to allow hanging then/else keywords. <a href="https://github.com/fourmolu/fourmolu/pull/479">#479</a></p>
 </li>
 </ul>
 <h3>Upstream changes:</h3>
@@ -255,7 +255,7 @@ types <a href="https://github.com/tweag/ormolu/pull/1170">PR 1170</a>.</p>
 </li>
 </ul>
 <h2>Fourmolu 0.18.0.0</h2>
-<ul><li><p>Fix AST check with sort-constraints in data constructor (<a href="https://github.com/fourmolu/fourmolu/issues/451">#451</a></p>
+<ul><li><p>Fix AST check with sort-constraints in data constructor. <a href="https://github.com/fourmolu/fourmolu/issues/451">#451</a></p>
 </li>
 </ul>
 <h3>Upstream changes:</h3>
@@ -294,21 +294,21 @@ control over formatting of complex operator chains. <a href="https://github.com/
 </li>
 </ul>
 <h2>Fourmolu 0.17.0.0</h2>
-<ul><li><p>Add new <code>import-grouping</code> option to group imports with grouping rules specified in configuration (<a href="https://github.com/fourmolu/fourmolu/pull/403">#403</a>)</p>
+<ul><li><p>Add new <code>import-grouping</code> option to group imports with grouping rules specified in configuration. <a href="https://github.com/fourmolu/fourmolu/pull/403">#403</a></p>
 </li>
-<li><p>Add new <code>sort-constraints</code> option to sort constraints alphabetically (<a href="https://github.com/fourmolu/fourmolu/pull/433">#433</a>)</p>
+<li><p>Add new <code>sort-constraints</code> option to sort constraints alphabetically. <a href="https://github.com/fourmolu/fourmolu/pull/433">#433</a></p>
 </li>
-<li><p>Add new <code>sort-derived-classes</code> option to sort classes in deriving clauses (<a href="https://github.com/fourmolu/fourmolu/pull/434">#434</a>)</p>
+<li><p>Add new <code>sort-derived-classes</code> option to sort classes in deriving clauses. <a href="https://github.com/fourmolu/fourmolu/pull/434">#434</a></p>
 </li>
-<li><p>Add new <code>sort-derived-clauses</code> option to sort classes deriving clauses (<a href="https://github.com/fourmolu/fourmolu/pull/434">#434</a>)</p>
+<li><p>Add new <code>sort-derived-clauses</code> option to sort classes deriving clauses. <a href="https://github.com/fourmolu/fourmolu/pull/434">#434</a></p>
 </li>
-<li><p>Add new <code>trailing-section-operators</code> option to disable trailing &quot;section&quot; operators (those that are <code>infixr 0</code>, such as <code>$</code>) (<a href="https://github.com/fourmolu/fourmolu/pull/444">#444</a>)</p>
+<li><p>Add new <code>trailing-section-operators</code> option to disable trailing &quot;section&quot; operators (those that are <code>infixr 0</code>, such as <code>$</code>). <a href="https://github.com/fourmolu/fourmolu/pull/444">#444</a></p>
 </li>
-<li><p>Fix issue where <code>single-constraint-parens: never</code> would drop parentheses around implicit parameters (<a href="https://github.com/fourmolu/fourmolu/issues/446">#446</a>)</p>
+<li><p>Fix issue where <code>single-constraint-parens: never</code> would drop parentheses around implicit parameters. <a href="https://github.com/fourmolu/fourmolu/issues/446">#446</a></p>
 </li>
-<li><p>Fix indentation for parenthesized expressions that start off the indentation column (<a href="https://github.com/fourmolu/fourmolu/issues/428">#428</a>)</p>
+<li><p>Fix indentation for parenthesized expressions that start off the indentation column. <a href="https://github.com/fourmolu/fourmolu/issues/428">#428</a></p>
 </li>
-<li><p>Allow multiline comments in indented contexts (<a href="https://github.com/fourmolu/fourmolu/issues/65">#65</a>)</p>
+<li><p>Allow multiline comments in indented contexts. <a href="https://github.com/fourmolu/fourmolu/issues/65">#65</a></p>
 </li>
 </ul>
 <h2>Fourmolu 0.16.2.0</h2>
@@ -336,7 +336,7 @@ control over formatting of complex operator chains. <a href="https://github.com/
 </li>
 </ul>
 <h2>Fourmolu 0.16.0.0</h2>
-<ul><li><p>Allow specifying path to configuration file with <code>--config</code> (<a href="https://github.com/fourmolu/fourmolu/issues/396">#396</a>)</p>
+<ul><li><p>Allow specifying path to configuration file with <code>--config</code>. <a href="https://github.com/fourmolu/fourmolu/issues/396">#396</a></p>
 </li>
 </ul>
 <h3>Upstream changes:</h3>
@@ -363,9 +363,9 @@ Enabled by <code>RequiredTypeArguments</code> (enabled by default).</p>
 </li>
 </ul>
 <h2>Fourmolu 0.15.0.0</h2>
-<ul><li><p>Add <code>single-deriving-parens</code> configuration option to determine if <code>deriving</code> clauses of a single type should be parenthesized (<a href="https://github.com/fourmolu/fourmolu/pull/386">#386</a>)</p>
+<ul><li><p>Add <code>single-deriving-parens</code> configuration option to determine if <code>deriving</code> clauses of a single type should be parenthesized. <a href="https://github.com/fourmolu/fourmolu/pull/386">#386</a></p>
 </li>
-<li><p>Fix the order in which the configurations are applied (<a href="https://github.com/fourmolu/fourmolu/issues/390">#390</a>)</p>
+<li><p>Fix the order in which the configurations are applied. <a href="https://github.com/fourmolu/fourmolu/issues/390">#390</a></p>
 </li>
 </ul>
 <h3>Upstream changes:</h3>
@@ -390,11 +390,11 @@ information regarding operator fixity inference. <a href="https://github.com/twe
 </li>
 </ul>
 <h2>Fourmolu 0.14.1.0</h2>
-<ul><li><p>Fix <code>single-constraint-parens: never</code> for nested quantified constraints (<a href="https://github.com/fourmolu/fourmolu/issues/374">#374</a>)</p>
+<ul><li><p>Fix <code>single-constraint-parens: never</code> for nested quantified constraints. <a href="https://github.com/fourmolu/fourmolu/issues/374">#374</a></p>
 </li>
-<li><p>Fix <code>column-limit</code> with <code>BlockArguments</code> (<a href="https://github.com/fourmolu/fourmolu/issues/377">#377</a>)</p>
+<li><p>Fix <code>column-limit</code> with <code>BlockArguments</code>. <a href="https://github.com/fourmolu/fourmolu/issues/377">#377</a></p>
 </li>
-<li><p>Fixed an issue where re-exporting a module with Haddock comments + <code>import-exports=leading</code> was indented too far (<a href="https://github.com/fourmolu/fourmolu/issues/381">#381</a>)</p>
+<li><p>Fixed an issue where re-exporting a module with Haddock comments + <code>import-exports=leading</code> was indented too far. <a href="https://github.com/fourmolu/fourmolu/issues/381">#381</a></p>
 </li>
 </ul>
 <h3>Upstream changes:</h3>
@@ -414,9 +414,9 @@ default)</p>
 </li>
 </ul>
 <h2>Fourmolu 0.14.0.0</h2>
-<ul><li><p>Provide <code>resolvePrinterOpts</code> instead of <code>fillMissingPrinterOpts</code></p>
+<ul><li><p>Provide <code>resolvePrinterOpts</code> instead of <code>fillMissingPrinterOpts</code>.</p>
 </li>
-<li><p>Format configuration better in <code>--debug</code> output</p>
+<li><p>Format configuration better in <code>--debug</code> output.</p>
 </li>
 </ul>
 <h3>Upstream changes:</h3>
@@ -435,11 +435,11 @@ declarations. <a href="https://github.com/tweag/ormolu/issues/1065">Issue 1065</
 </li>
 </ul>
 <h2>Fourmolu 0.13.1.0</h2>
-<ul><li><p>Fix <code>single-constraint-parens: never</code> with <code>QuantifiedConstraints</code> (<a href="https://github.com/fourmolu/fourmolu/issues/340">#340</a>)</p>
+<ul><li><p>Fix <code>single-constraint-parens: never</code> with <code>QuantifiedConstraints</code>. <a href="https://github.com/fourmolu/fourmolu/issues/340">#340</a></p>
 </li>
-<li><p>Fix issue with single documented export + <code>import-export-style: leading</code> (<a href="https://github.com/fourmolu/fourmolu/issues/341">#341</a>)</p>
+<li><p>Fix issue with single documented export + <code>import-export-style: leading</code>. <a href="https://github.com/fourmolu/fourmolu/issues/341">#341</a></p>
 </li>
-<li><p>Fix reexports configuration not allowing repeated modules (<a href="https://github.com/fourmolu/fourmolu/issues/336">#336</a>)</p>
+<li><p>Fix reexports configuration not allowing repeated modules. <a href="https://github.com/fourmolu/fourmolu/issues/336">#336</a></p>
 </li>
 </ul>
 <h2>Fourmolu 0.13.0.0</h2>
@@ -499,15 +499,15 @@ only if they occur as the applicand. <a href="https://github.com/tweag/ormolu/is
 </ul>
 <h2>Fourmolu 0.12.0.0</h2>
 <ul><li><p>Add <code>single-constraint-parens</code> option for controlling parenthesis around constraints in type
-signatures. See <a href="https://github.com/fourmolu/fourmolu/pull/304">issue 288</a></p>
+signatures. <a href="https://github.com/fourmolu/fourmolu/pull/304">#304</a></p>
 </li>
 <li><p>Add <code>column-limit</code> option to try to insert line breaks when lines exceed a certain length.
 May break idempotence in some particularly painful cases.
-See <a href="https://github.com/fourmolu/fourmolu/pull/305">issue 71</a></p>
+<a href="https://github.com/fourmolu/fourmolu/pull/305">#305</a></p>
 </li>
 <li><p>Add a new CLI flag <code>--print-defaults</code> which makes fourmolu print default options to stdout.
 This can be used to generate default config which can be further tweaked by user <code>fourmolu --print-defaults &gt; fourmolu.yaml</code>.
-See <a href="https://github.com/fourmolu/fourmolu/pull/308">issue 307</a></p>
+<a href="https://github.com/fourmolu/fourmolu/pull/308">#308</a></p>
 </li>
 </ul>
 <h3>Upstream changes:</h3>
@@ -545,8 +545,7 @@ differently.</p>
 </li>
 </ul>
 <h2>Fourmolu 0.11.0.0</h2>
-<ul><li><p>Added the <code>no-space</code> value for the <code>in-style</code> option. See <a href="https://github.com/fourmolu/fourmolu/291">issue
-291</a></p>
+<ul><li><p>Added the <code>no-space</code> value for the <code>in-style</code> option. <a href="https://github.com/fourmolu/fourmolu/issues/291">#291</a></p>
 </li>
 </ul>
 <h3>Upstream changes:</h3>
@@ -587,26 +586,26 @@ seems to have been confusing, see e.g. <a href="https://github.com/tweag/ormolu/
 </li>
 </ul>
 <h2>Fourmolu 0.10.1.0</h2>
-<ul><li><p>Fix bug where using <code>{-</code> in a single-line comment would wrongfully escape it (<a href="https://github.com/fourmolu/fourmolu/issues/265">#265</a>)</p>
+<ul><li><p>Fix bug where using <code>{-</code> in a single-line comment would wrongfully escape it. <a href="https://github.com/fourmolu/fourmolu/issues/265">#265</a></p>
 </li>
-<li><p>Fix idempotence bug with indented multiline comments (<a href="https://github.com/fourmolu/fourmolu/issues/273">#273</a>)</p>
+<li><p>Fix idempotence bug with indented multiline comments. <a href="https://github.com/fourmolu/fourmolu/issues/273">#273</a></p>
 </li>
 </ul>
 <h2>Fourmolu 0.10.0.0</h2>
 <p>New options:</p>
-<ul><li><p>New <code>leading-args</code> option to <code>function-arrows</code> configuration that allows leading arrows only for function arguments (<a href="https://github.com/fourmolu/fourmolu/issues/233">#233</a>)</p>
+<ul><li><p>New <code>leading-args</code> option to <code>function-arrows</code> configuration that allows leading arrows only for function arguments. <a href="https://github.com/fourmolu/fourmolu/issues/233">#233</a></p>
 </li>
-<li><p>Add <code>haddock-style-module</code> option (<a href="https://github.com/fourmolu/fourmolu/pull/135">#135</a>)</p>
+<li><p>Add <code>haddock-style-module</code> option. <a href="https://github.com/fourmolu/fourmolu/pull/135">#135</a></p>
 </li>
 </ul>
 <p>Improvements of existing options:</p>
-<ul><li><p>Add unicode formatting for quasiquotes and arrow brackets (<a href="https://github.com/fourmolu/fourmolu/pull/261">#261</a>)</p>
+<ul><li><p>Add unicode formatting for quasiquotes and arrow brackets. <a href="https://github.com/fourmolu/fourmolu/pull/261">#261</a></p>
 </li>
 </ul>
 <p>Bug fixes:</p>
 <ul><li><p>Fix bug with <code>let-style</code> changing single-line let-in blocks in <code>do</code> blocks to multiline.</p>
 </li>
-<li><p>Don't consider the first space after <code>--</code> part of the comment (<a href="https://github.com/fourmolu/fourmolu/pull/255">#255</a>)</p>
+<li><p>Don't consider the first space after <code>--</code> part of the comment. <a href="https://github.com/fourmolu/fourmolu/pull/255">#255</a></p>
 </li>
 </ul>
 <h3>Upstream changes:</h3>
@@ -645,37 +644,37 @@ syntactic features:</p>
 </ul>
 <h2>Fourmolu 0.9.0.0</h2>
 <p>New configuration options:</p>
-<ul><li><p>Add <code>let-style</code> and <code>in-style</code> configuration options (<a href="https://github.com/fourmolu/fourmolu/pull/229">#229</a>). The default is set to <code>let-style: auto</code> and <code>in-style: right-align</code>, which should not reformat already formatted files <em>(with some exceptions depending on comment placement)</em>, but allows users to format with <code>newline</code> without additional configuration.</p>
+<ul><li><p>Add <code>let-style</code> and <code>in-style</code> configuration options. The default is set to <code>let-style: auto</code> and <code>in-style: right-align</code>, which should not reformat already formatted files <em>(with some exceptions depending on comment placement)</em>, but allows users to format with <code>newline</code> without additional configuration. <a href="https://github.com/fourmolu/fourmolu/pull/229">#229</a></p>
 </li>
-<li><p>Add <code>unicode</code> configuration (<a href="https://github.com/fourmolu/fourmolu/pull/206">#206</a>)</p>
+<li><p>Add <code>unicode</code> configuration. <a href="https://github.com/fourmolu/fourmolu/pull/206">#206</a></p>
 </li>
 </ul>
 <p>Bug fixes:</p>
-<ul><li><p>Fix some edge cases with function arrows (<a href="https://github.com/fourmolu/fourmolu/pull/247">#247</a>)</p>
+<ul><li><p>Fix some edge cases with function arrows. <a href="https://github.com/fourmolu/fourmolu/pull/247">#247</a></p>
 </li>
-<li><p>Fix formatting of module header + export lists when <code>WARNING</code> or <code>DEPRECATED</code> pragma is present (<a href="https://github.com/fourmolu/fourmolu/pull/244">#244</a>)</p>
+<li><p>Fix formatting of module header + export lists when <code>WARNING</code> or <code>DEPRECATED</code> pragma is present. <a href="https://github.com/fourmolu/fourmolu/pull/244">#244</a></p>
 </li>
-<li><p>Fixed a bug where an extra space was inserted before promoted types (e.g. <code>foo @'True</code>) (<a href="https://github.com/fourmolu/fourmolu/pull/211">#211</a>)</p>
+<li><p>Fixed a bug where an extra space was inserted before promoted types (e.g. <code>foo @'True</code>). <a href="https://github.com/fourmolu/fourmolu/pull/211">#211</a></p>
 </li>
-<li><p>When <code>--respectful</code> is enabled, a <code>where</code> keyword on the line after the export list will not be moved up to the end of the previous line. (<a href="https://github.com/fourmolu/fourmolu/issues/167">#167</a>)</p>
+<li><p>When <code>--respectful</code> is enabled, a <code>where</code> keyword on the line after the export list will not be moved up to the end of the previous line. <a href="https://github.com/fourmolu/fourmolu/issues/167">#167</a></p>
 </li>
 </ul>
 <h2>Fourmolu 0.8.2.0</h2>
-<ul><li><p>Add <code>multi-line-compact</code> option to <code>haddock-style</code> that will output <code>{-|</code> for multiline haddocks instead of <code>{- |</code> (<a href="https://github.com/fourmolu/fourmolu/pull/130">#130</a>)</p>
+<ul><li><p>Add <code>multi-line-compact</code> option to <code>haddock-style</code> that will output <code>{-|</code> for multiline haddocks instead of <code>{- |</code>. <a href="https://github.com/fourmolu/fourmolu/pull/130">#130</a></p>
 </li>
-<li><p>Add <code>function-arrows</code> configuration option to style arrow placement in type signatures (<a href="https://github.com/fourmolu/fourmolu/pull/209">#209</a>)</p>
+<li><p>Add <code>function-arrows</code> configuration option to style arrow placement in type signatures. <a href="https://github.com/fourmolu/fourmolu/pull/209">#209</a></p>
 </li>
 </ul>
 <h2>Fourmolu 0.8.1.0</h2>
-<ul><li><p>Add <code>emptyConfig</code> (<a href="https://github.com/fourmolu/fourmolu/pull/221">#221</a>)</p>
+<ul><li><p>Add <code>emptyConfig</code>. <a href="https://github.com/fourmolu/fourmolu/pull/221">#221</a></p>
 </li>
-<li><p>Fixed CLI options not overriding config file options, broken in 0.7.0.0 (<a href="https://github.com/fourmolu/fourmolu/pull/225">#225</a>)</p>
+<li><p>Fixed CLI options not overriding config file options, broken in 0.7.0.0. <a href="https://github.com/fourmolu/fourmolu/pull/225">#225</a></p>
 </li>
 </ul>
 <h2>Fourmolu 0.8.0.0</h2>
-<ul><li><p>Consolidate <code>import-export-comma-style</code> and <code>diff-friendly-import-export</code> into a new option <code>import-export-style</code> (<a href="https://github.com/fourmolu/fourmolu/pull/207">#201</a>)</p>
+<ul><li><p>Consolidate <code>import-export-comma-style</code> and <code>diff-friendly-import-export</code> into a new option <code>import-export-style</code>. <a href="https://github.com/fourmolu/fourmolu/pull/207">#207</a></p>
 </li>
-<li><p>Accept folders as input (<a href="https://github.com/fourmolu/fourmolu/issues/213">#213</a>)</p>
+<li><p>Accept folders as input. <a href="https://github.com/fourmolu/fourmolu/issues/213">#213</a></p>
 </li>
 </ul>
 <h3>Upstream changes:</h3>
@@ -699,17 +698,17 @@ both huge <code>.cabal</code> files and a large number of individual modules. <a
 </li>
 </ul>
 <h2>Fourmolu 0.7.0.1</h2>
-<ul><li><p>Fix bad copy/paste where parsing errors for <code>haddock-style</code> would mention <code>CommaStyle</code></p>
+<ul><li><p>Fix bad copy/paste where parsing errors for <code>haddock-style</code> would mention <code>CommaStyle</code>.</p>
 </li>
-<li><p>Include relevant test files in sdist bundle</p>
+<li><p>Include relevant test files in sdist bundle.</p>
 </li>
 </ul>
 <h2>Fourmolu 0.7.0.0</h2>
-<ul><li><p>Add <code>--quiet</code> flag to make the output quieter</p>
+<ul><li><p>Add <code>--quiet</code> flag to make the output quieter.</p>
 </li>
-<li><p>Removed <code>--cabal-default-extensions</code> flag; the behavior is now enabled by default</p>
+<li><p>Removed <code>--cabal-default-extensions</code> flag; the behavior is now enabled by default.</p>
 </li>
-<li><p>Add <code>fixities</code> configuration to <code>fourmolu.yaml</code></p>
+<li><p>Add <code>fixities</code> configuration to <code>fourmolu.yaml</code>.</p>
 <ul><li><p>See the notes in the Ormolu changelog below, except instead of providing fixity information in a <code>.ormolu</code> file, it should be in a <code>fixities</code> config option in <code>fourmolu.yaml</code>, e.g.</p>
 </li>
 </ul>
@@ -717,9 +716,9 @@ both huge <code>.cabal</code> files and a large number of individual modules. <a
   - 'infixr 8 .='
   - 'infixr 5 #'
 </code></pre></li>
-<li><p>Fixed issue with <code>import-export-comma-style</code> for multiline import/export elements (<a href="https://github.com/fourmolu/fourmolu/pull/187">#187</a>)</p>
+<li><p>Fixed issue with <code>import-export-comma-style</code> for multiline import/export elements. <a href="https://github.com/fourmolu/fourmolu/pull/187">#187</a></p>
 </li>
-<li><p>Multiline haddock comments with consecutive empty newlines will no longer report an &quot;AST differs&quot; error (<a href="https://github.com/fourmolu/fourmolu/issues/172">#172</a>)</p>
+<li><p>Multiline haddock comments with consecutive empty newlines will no longer report an &quot;AST differs&quot; error. <a href="https://github.com/fourmolu/fourmolu/issues/172">#172</a></p>
 </li>
 </ul>
 <h3>Upstream changes:</h3>
@@ -791,19 +790,19 @@ record with a Haddock. <a href="https://github.com/tweag/ormolu/issues/881">Issu
 </li>
 </ul>
 <h2>Fourmolu 0.6.0.0</h2>
-<ul><li><p>Fixed regression in 0.5.0.0 with multiline tuples (<a href="https://github.com/fourmolu/fourmolu/pull/162">#162</a>)</p>
+<ul><li><p>Fixed regression in 0.5.0.0 with multiline tuples. <a href="https://github.com/fourmolu/fourmolu/pull/162">#162</a></p>
 </li>
-<li><p>Fixed regression in 0.5.0.0 with multiline record types (<a href="https://github.com/fourmolu/fourmolu/pull/160">#160</a>)</p>
+<li><p>Fixed regression in 0.5.0.0 with multiline record types. <a href="https://github.com/fourmolu/fourmolu/pull/160">#160</a></p>
 </li>
-<li><p>Fixed regression in 0.5.0.0 with indentation after a list comprehension (<a href="https://github.com/fourmolu/fourmolu/pull/149">#149</a>)</p>
+<li><p>Fixed regression in 0.5.0.0 with indentation after a list comprehension. <a href="https://github.com/fourmolu/fourmolu/pull/149">#149</a></p>
 </li>
-<li><p>Add <code>import-export-comma-style</code> configuration to allow leading commas in module import/export lists</p>
+<li><p>Add <code>import-export-comma-style</code> configuration to allow leading commas in module import/export lists.</p>
 </li>
 </ul>
 <h2>Fourmolu 0.5.0.0</h2>
-<ul><li><p>Fixed issue with leading commas in guards (<a href="https://github.com/fourmolu/fourmolu/pull/123">#123</a>)</p>
+<ul><li><p>Fixed issue with leading commas in guards. <a href="https://github.com/fourmolu/fourmolu/pull/123">#123</a></p>
 </li>
-<li><p>Use trailing haddocks for record fields when using leading commas (<a href="https://github.com/fourmolu/fourmolu/pull/124">#124</a>)</p>
+<li><p>Use trailing haddocks for record fields when using leading commas. <a href="https://github.com/fourmolu/fourmolu/pull/124">#124</a></p>
 </li>
 </ul>
 <h3>Upstream changes:</h3>
@@ -860,11 +859,11 @@ into regular comments. <a href="https://github.com/tweag/ormolu/issues/474">Issu
 </li>
 </ul>
 <h2>Fourmolu 0.4.0.0</h2>
-<ul><li><p>Write &quot;Loaded config from&quot; message to <code>stderr</code> instead of <code>stdout</code> (<a href="https://github.com/fourmolu/fourmolu/pull/42">#42</a>)</p>
+<ul><li><p>Write &quot;Loaded config from&quot; message to <code>stderr</code> instead of <code>stdout</code>. <a href="https://github.com/fourmolu/fourmolu/pull/42">#42</a></p>
 </li>
-<li><p>Fixed issue with multiline haddocks in indented contexts (<a href="https://github.com/fourmolu/fourmolu/pull/64">#64</a>)</p>
+<li><p>Fixed issue with multiline haddocks in indented contexts. <a href="https://github.com/fourmolu/fourmolu/pull/64">#64</a></p>
 </li>
-<li><p>Avoid renaming magic comments (<a href="https://github.com/fourmolu/fourmolu/pull/90">#90</a>)</p>
+<li><p>Avoid renaming magic comments. <a href="https://github.com/fourmolu/fourmolu/pull/90">#90</a></p>
 </li>
 </ul>
 <h3>Upstream changes:</h3>
@@ -1314,7 +1313,7 @@ anymore. <a href="https://github.com/tweag/ormolu/issues/404">Issue 404</a>.</p>
         <footer class="border-top border-secondary-subtle mt-5 p-4">
             <p>
                 Documentation built from commit
-                <a href="https://github.com/fourmolu/fourmolu/tree/248e486c2cd9974d7ed98ee454f56b4aa8d69f06"><code>248e486c2cd9974d7ed98ee454f56b4aa8d69f06</code></a>
+                <a href="https://github.com/fourmolu/fourmolu/tree/5fa354966a6bf0b219d3472fca1c8d6df3509d04"><code>5fa354966a6bf0b219d3472fca1c8d6df3509d04</code></a>
             </p>
             <p>
                 Site proudly generated by
